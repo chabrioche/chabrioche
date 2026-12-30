@@ -1,7 +1,5 @@
 <h1><img alt="Hi, I'm Pierre" src="images/banner.svg" width="100%"></h1>
 
-**I build tools for coding agents, and I like electronics.**
-
 Most of my projects sit between the two: helping an agent, even with a small model, to do real engineering work.
 
 ## Work with agents
@@ -21,11 +19,6 @@ Most of my projects sit between the two: helping an agent, even with a small mod
     <td width="80"><a href="https://github.com/chabrioche/harness-workbench"><img alt="" src="images/harness-workbench.svg" width="80"></a></td>
     <td><a href="https://github.com/chabrioche/harness-workbench"><b>Harness Workbench</b></a></td>
     <td>Build and test your own agents and skills. It shows what works, how often, and what to improve.</td>
-  </tr>
-  <tr>
-    <td width="80"><a href="https://github.com/chabrioche/rag-it"><img alt="" src="images/rag-it.svg" width="80"></a></td>
-    <td><a href="https://github.com/chabrioche/rag-it"><b>rag-it</b></a></td>
-    <td>Give your agent the documents, and it finds the right page. The search runs on your machine, with no server and no model.</td>
   </tr>
 </table>
 
@@ -88,7 +81,5 @@ Most of my projects sit between the two: helping an agent, even with a small mod
     <td>No code, only discussions about engineering.</td>
   </tr>
 </table>
-
-A question, or an idea to challenge? [Start a discussion](https://github.com/chabrioche/lets-talk-about-engineering-stuff/discussions).
 
 <p><img alt="" src="images/footer.svg" width="100%"></p>
