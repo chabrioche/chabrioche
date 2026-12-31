@@ -42,7 +42,7 @@ Most of my projects sit between the two: helping an agent, even with a small mod
   </tr>
 </table>
 
-## Design hardware and firmware
+## Write firmware
 
 <table>
   <tr>
@@ -54,16 +54,6 @@ Most of my projects sit between the two: helping an agent, even with a small mod
     <td width="80"><a href="https://github.com/chabrioche/flash-kv"><img alt="" src="images/flash-kv.svg" width="80"></a></td>
     <td><a href="https://github.com/chabrioche/flash-kv"><b>Flash KV</b></a></td>
     <td>A C library that keeps the settings of a device in a flash memory, even when the power is cut.</td>
-  </tr>
-  <tr>
-    <td width="80"><a href="https://github.com/chabrioche/apb-spi-controller"><img alt="" src="images/apb-spi-controller.svg" width="80"></a></td>
-    <td><a href="https://github.com/chabrioche/apb-spi-controller"><b>APB SPI Controller</b></a></td>
-    <td>An SPI controller for microcontrollers, in SystemVerilog.</td>
-  </tr>
-  <tr>
-    <td width="80"><a href="https://github.com/chabrioche/flash-interface"><img alt="" src="images/flash-interface.svg" width="80"></a></td>
-    <td><a href="https://github.com/chabrioche/flash-interface"><b>Flash Interface</b></a></td>
-    <td>The block between a RISC-V processor and its flash memory, in SystemVerilog.</td>
   </tr>
 </table>
 
