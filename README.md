@@ -42,21 +42,6 @@ Most of my projects sit between the two: helping an agent, even with a small mod
   </tr>
 </table>
 
-## Write firmware
-
-<table>
-  <tr>
-    <th width="80">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-    <th align="left" width="200">Project</th>
-    <th align="left">What it is</th>
-  </tr>
-  <tr>
-    <td width="80"><a href="https://github.com/chabrioche/flash-kv"><img alt="" src="images/flash-kv.svg" width="80"></a></td>
-    <td><a href="https://github.com/chabrioche/flash-kv"><b>Flash KV</b></a></td>
-    <td>A C library that keeps the settings of a device in a flash memory, even when the power is cut.</td>
-  </tr>
-</table>
-
 ## Learn and talk
 
 <table>
