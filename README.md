@@ -63,7 +63,7 @@ Most of my projects sit between the two: helping an agent, even with a small mod
   <tr>
     <td width="80"><a href="https://github.com/chabrioche/flash-interface"><img alt="" src="images/flash-interface.svg" width="80"></a></td>
     <td><a href="https://github.com/chabrioche/flash-interface"><b>Flash Interface</b></a></td>
-    <td>The block between a RISC-V processor and its flash memory, in SystemVerilog, with lessons to understand it. The model of the memory is written, the interface comes next.</td>
+    <td>The block between a RISC-V processor and its flash memory, in SystemVerilog. The model of the memory is written, the interface comes next.</td>
   </tr>
 </table>
 
